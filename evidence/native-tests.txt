@@ -1,0 +1,46 @@
+test_aggregate (test_audit.TestAudit.test_aggregate) ... ok
+test_bad_count_boolean (test_audit.TestAudit.test_bad_count_boolean) ... ok
+test_bad_count_negative (test_audit.TestAudit.test_bad_count_negative) ... ok
+test_bad_count_too_large (test_audit.TestAudit.test_bad_count_too_large) ... ok
+test_bad_property_id (test_audit.TestAudit.test_bad_property_id) ... ok
+test_bad_requirement (test_audit.TestAudit.test_bad_requirement) ... ok
+test_bad_sample_type (test_audit.TestAudit.test_bad_sample_type) ... ok
+test_bad_vacuity (test_audit.TestAudit.test_bad_vacuity) ... ok
+test_complete_pass (test_audit.TestAudit.test_complete_pass) ... ok
+test_contradiction (test_audit.TestAudit.test_contradiction) ... ok
+test_deep_json (test_audit.TestAudit.test_deep_json) ... ok
+test_duplicate_ids (test_audit.TestAudit.test_duplicate_ids) ... ok
+test_duplicate_keys (test_audit.TestAudit.test_duplicate_keys) ... ok
+test_empty_properties (test_audit.TestAudit.test_empty_properties) ... ok
+test_file_changed_before_open (test_audit.TestAudit.test_file_changed_before_open) ... ok
+test_file_changed_during_read (test_audit.TestAudit.test_file_changed_during_read) ... ok
+test_float (test_audit.TestAudit.test_float) ... ok
+test_huge_integer (test_audit.TestAudit.test_huge_integer) ... ok
+test_indeterminate_required (test_audit.TestAudit.test_indeterminate_required) ... ok
+test_invalid_utf8 (test_audit.TestAudit.test_invalid_utf8) ... ok
+test_known_failure_over_review (test_audit.TestAudit.test_known_failure_over_review) ... ok
+test_missing_claim_field (test_audit.TestAudit.test_missing_claim_field) ... ok
+test_missing_claim_object (test_audit.TestAudit.test_missing_claim_object) ... ok
+test_nan (test_audit.TestAudit.test_nan) ... ok
+test_nested_duplicate_keys (test_audit.TestAudit.test_nested_duplicate_keys) ... ok
+test_null_claim_object (test_audit.TestAudit.test_null_claim_object) ... ok
+test_oversize (test_audit.TestAudit.test_oversize) ... ok
+test_path_replaced_after_read (test_audit.TestAudit.test_path_replaced_after_read) ... ok
+test_seeded_oracle (test_audit.TestAudit.test_seeded_oracle) ... ok
+test_symlink_fifo_directory (test_audit.TestAudit.test_symlink_fifo_directory) ... ok
+test_too_many_properties (test_audit.TestAudit.test_too_many_properties) ... ok
+test_too_many_rows (test_audit.TestAudit.test_too_many_rows) ... ok
+test_truth_table (test_audit.TestAudit.test_truth_table) ... ok
+test_unknown_claim_field (test_audit.TestAudit.test_unknown_claim_field) ... ok
+test_unknown_consequent_opportunity (test_audit.TestAudit.test_unknown_consequent_opportunity) ... ok
+test_unknown_field (test_audit.TestAudit.test_unknown_field) ... ok
+test_vacuous_optional (test_audit.TestAudit.test_vacuous_optional) ... ok
+test_vacuous_required (test_audit.TestAudit.test_vacuous_required) ... ok
+test_version_boolean (test_audit.TestAudit.test_version_boolean) ... ok
+test_zero_samples_optional (test_audit.TestAudit.test_zero_samples_optional) ... ok
+test_zero_samples_required (test_audit.TestAudit.test_zero_samples_required) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests
+
+OK

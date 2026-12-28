@@ -1,0 +1,12 @@
+60aabf24c9dc3027f18be1bfeebc75f587fb14b0c38e7ac95f0284eac81d2294  ./.agents/skills/assertion-vacuity-evidence-audit/SKILL.md
+17bca16fdab5e0b4b307eef2d3d67aeb6f75dad5ffa34f203c99b72a5c781bbc  ./.agents/skills/assertion-vacuity-evidence-audit/references/schema.md
+0868f1a2e444a2369b8cac265ffe7a1d167a3788fffd9f8e75cb5fdd894514f0  ./.agents/skills/assertion-vacuity-evidence-audit/scripts/audit.py
+ec58e2cd4f33beff61ad03ac9b4dd9947e3948c3cf599b38bb9bd50df470e135  ./README.md
+fde227d878c9784eaeecbb86b885c98f670177d6c13663dcf7d8d1c0c9242c8c  ./evidence/independent-summary.json
+20475a85721b1ff24d7dacf79f822fc2a47f9f7a8f095c23eea3b5b6ad0ceaed  ./evidence/independent_oracle.py
+9dddb441c84045bdb6d7dbb2085b19c23d6858ad71c65684aa248b598734db84  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/validator.txt
+3f8ed0e01f753f891b9a345c353317a757ec81fa50f394b62270d2c117c10189  ./examples/pass.json
+43c375710a172f63b26cff2bd7443f98bc35378d6446b5ff3a41a70803353188  ./examples/unknown-review.json
+8973348a851d9ac6aad3fcc326611ad8d3975d27583fb4b21f2e6d06be470e6e  ./examples/vacuous-fail.json
+41a5c20ccedbc206c2c1aab116f557ee7f28be90f54cecae8077db6cc840a0dd  ./tests/test_audit.py

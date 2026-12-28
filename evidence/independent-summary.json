@@ -1,0 +1,8 @@
+{
+  "cases": 240,
+  "repeated_cli_executions": 480,
+  "deterministic": true,
+  "independent_semantics_checked": true,
+  "synthetic_evidence_only": true,
+  "report_sha256": "59c3cd7189f7008525e6121808e16c00b9ade234b666e4d75d19b19555763ec0"
+}

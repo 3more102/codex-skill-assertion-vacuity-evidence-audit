@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "properties": [
+    {
+      "id": "p",
+      "require_nonvacuous": true,
+      "samples": [
+        {
+          "antecedent": null,
+          "consequent": true
+        }
+      ],
+      "claims": {
+        "samples": 1,
+        "opportunities": 0,
+        "passed": 0,
+        "failed": 0,
+        "unknown": 1,
+        "inactive": 0,
+        "vacuity": "indeterminate"
+      }
+    }
+  ]
+}
